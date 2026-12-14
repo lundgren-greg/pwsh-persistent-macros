@@ -1,3 +1,10 @@
+<!-- BEGIN greg-agent-sync (managed by pc-context-mcp: context\tools\Test-AgentSync.ps1 -Fix) -->
+## Shared agent context (REQUIRED for every agent, every session)
+- You MUST read `C:\Repos\pc-context-mcp\context\DIRECTIVES.md` and `C:\Repos\pc-context-mcp\context\STATE.md` (live, refreshed every 2 min) at session start, and check the last 20 lines of `C:\Repos\pc-context-mcp\context\CHANGELOG.md`. Do not act on memory alone.
+- You MUST log every lasting change (file, config, task, server, repo, setting) right after making it: `powershell -NoProfile -File C:\Repos\pc-context-mcp\context\tools\log-change.ps1 -Agent "<your name>" -Text "<what changed, full path>"`
+- Where things are (repos, wiki, machines, bots): `C:\Repos\pc-context-mcp\context\MAP.md`, then `C:\Repos\wiki\Home.md`. No secrets in any log, file or reply.
+<!-- END greg-agent-sync -->
+
 # Agent instructions — pwsh-persistent-macros
 
 Read `PROJECT.md` first for current status, blockers, and the session resume checklist.
